@@ -38,7 +38,7 @@ addresses and more. No drivers, no modifications, no data leaves your computer.
 **Requirements:** Windows 10 or 11 · Python 3.9+ (with Tkinter, included in the standard Windows installer).
 
 ```powershell
-git clone https://github.com/<your-username>/hwid-viewer.git
+git clone https://github.com/Rost1kaa/hwid-viewer.git
 cd hwid-viewer
 python hwid_viewer.py
 ```
